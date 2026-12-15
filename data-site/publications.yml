@@ -2,6 +2,13 @@
 # DOI only, without https://doi.org/. Mark your own name with ** **.
 # kind: Article or Preprint. role: First author, Last author, or leave it out.
 
+- title: "Quantitative biomarker profiling of serum samples in the By-Band-Sleeve trial"
+  year: "2026"
+  authors: "Smith M, Goudswaard L, **Hughes DA**, Blazeby J, Rogers C, Ring S, Timpson NJ, Corbin LJ"
+  journal: "Wellcome Open Research"
+  doi: "10.12688/wellcomeopenres.24918.1"
+  kind: Preprint
+
 - title: "Comprehensive Assessment of the Health and Nutritional Status of Active-Duty United States Army Soldiers: The Military Health and Nutrition Examination Study Protocol"
   year: "2026"
   authors: "Berryman CE, Bukhari AS, Rood JC, **Hughes DA**, …, Lieberman HR"
@@ -21,6 +28,13 @@
   authors: "Lakshmi S Devarakonda S, **Hughes DA**, Rodriguez C, Goncalves MD, Heymsfield SB"
   journal: "Advances in Nutrition"
   doi: "10.1016/j.advnut.2026.100626"
+  kind: Article
+
+- title: "Untargeted metabolomics data in the By-Band-Sleeve trial and ALSPAC: integrating clinical trial and population cohort data"
+  year: "2025"
+  authors: "Smith M, Goudswaard L, **Hughes DA**, …, Timpson NJ, Corbin LJ"
+  journal: "Wellcome Open Research"
+  doi: "10.12688/wellcomeopenres.24917.2"
   kind: Article
 
 - title: "Estimating the causal effect of body mass index on gut microbiota variation"

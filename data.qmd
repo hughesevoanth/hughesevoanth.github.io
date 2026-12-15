@@ -11,6 +11,18 @@ Ninety-two inflammatory proteins measured with Olink in mothers and their childr
 
 [Data note](https://doi.org/10.12688/wellcomeopenres.18482.2)
 
+## NMR metabolomics in the By-Band-Sleeve trial
+
+NMR metabolomics in serum from the By-Band-Sleeve trial, which compared gastric bypass, gastric band and sleeve gastrectomy, and from a linked observational study. Samples were taken before and after surgery. After quality control, the dataset holds 1,410 samples from 1,045 people, each with 250 metabolic traits.
+
+[Data note](https://doi.org/10.12688/wellcomeopenres.24918.1)
+
+## Untargeted metabolomics in the By-Band-Sleeve trial and ALSPAC
+
+Mass-spectrometry metabolomics from Metabolon, run as one experiment on samples from the By-Band-Sleeve trial and from ALSPAC participants at age 30. After quality control, the dataset holds 1,176 features in 1,062 trial participants, measured before and after surgery, and 517 ALSPAC participants.
+
+[Data note](https://doi.org/10.12688/wellcomeopenres.24917.2)
+
 ## Genetic data in the UK Millennium Cohort Study
 
 A DNA bank of 23,336 saliva samples from children and their parents. The paper covers collection, extraction, genotyping and imputation.
