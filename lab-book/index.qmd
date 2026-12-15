@@ -1,0 +1,18 @@
+---
+title: "Lab book"
+description: "Small analyses I run to check an idea. They are not peer reviewed, and some will be wrong."
+page-layout: full
+listing:
+  contents: "posts/**/index.qmd"
+  sort: "date desc"
+  type: table
+  fields: [date, title, categories]
+  categories: true
+  sort-ui: false
+  filter-ui: [title, categories, date]
+  date-format: "D MMM YYYY"
+  page-size: 50
+  feed: true
+---
+
+Every entry uses simulated or public data, and the code is on the page.

@@ -1,0 +1,23 @@
+---
+title: "About"
+---
+
+::: {.portrait}
+![](assets/img/moose.png){fig-alt="David Hughes looking to one side, in front of a framed poster and a house plant."}
+:::
+
+I'm David, though most people call me Moose. I'm an Assistant Professor at [Pennington Biomedical Research Center](https://www.pbrc.edu/research-and-faculty/faculty/hughes-david.aspx) in Baton Rouge, Louisiana.
+
+I trained in anthropology and biochemistry, and spent my PhD on molecular evolution in humans and other mammals. At the MRC Integrative Epidemiology Unit in Bristol I moved into genetic epidemiology. The questions changed, but the raw material is the same: variation between people, where it comes from and what it does.
+
+## Education
+
+- PhD, Molecular Anthropology, University of Leipzig and Max Planck Institute for Evolutionary Anthropology, 2009
+- MS, Biology, University of Oxford, 2002
+- BS, Biochemistry, and BA, Anthropology, Louisiana State University, 2001
+
+## Contact
+
+Email [david.hughes@pbrc.edu](mailto:david.hughes@pbrc.edu), or find me on [GitHub](https://github.com/hughesevoanth).
+
+This is my personal website. My official page is on the [Pennington Biomedical site](https://www.pbrc.edu/research-and-faculty/faculty/hughes-david.aspx).

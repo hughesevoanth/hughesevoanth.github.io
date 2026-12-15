@@ -1,0 +1,46 @@
+---
+title: "Research"
+---
+
+Most of my work asks what body composition does to the rest of the body, and how confident we can be that the answer is causal.
+
+## How adiposity changes the molecules in blood
+
+People with higher body mass index have different metabolite and protein profiles. I combine observational data, Mendelian randomization and intervention trials to find out which of those differences adiposity causes.
+
+- [Effects of adiposity on the human plasma proteome](https://doi.org/10.1038/s41366-021-00896-1)
+- [BMI and metabolite response to a liquid mixed meal](https://doi.org/10.1016/j.ajcnut.2024.03.009)
+- [The metabolomic signature of weight loss and remission in DiRECT](https://doi.org/10.1007/s00125-023-06019-x)
+
+## When Mendelian randomization goes wrong
+
+Methods for non-linear Mendelian randomization can give badly biased answers. With colleagues I test them against outcomes where the right answer is already known.
+
+- [Detecting biases using negative controls](https://doi.org/10.1007/s10654-024-01113-9)
+- [Effect modification in the residual and doubly-ranked methods](https://doi.org/10.1007/s10654-025-01208-x)
+
+## Host genetics and the gut microbiome
+
+We mapped human genetic variants associated with the gut microbiome, then asked how far those signals can support causal claims. Caution is warranted.
+
+- [Genome-wide associations of human gut microbiome variation](https://doi.org/10.1038/s41564-020-0743-8)
+- [The causal effect of BMI on gut microbiota variation](https://doi.org/10.1101/2025.08.18.25333926) (preprint, not peer reviewed)
+
+## Including more of the world in genetic studies
+
+Large biobanks hold data from people of many ancestries, and much of it goes unused. I work on ways to include them properly.
+
+- [A framework for research into continental ancestry groups of the UK Biobank](https://doi.org/10.1186/s40246-022-00380-5)
+- [A genome-wide study of neutrophil count in people of African ancestry](https://doi.org/10.1186/s40246-024-00585-w)
+
+## Where I started: evolution
+
+My earlier work looked at natural selection and gene expression in humans and other primates, and I still collaborate on primate genomics.
+
+- [Increased constraints on MC4R during primate and human evolution](https://doi.org/10.1007/s00439-008-0591-8)
+- [Variation in the human placental transcriptome](https://doi.org/10.1186/s13059-015-0627-z)
+- [Population dynamics in recent chimpanzee history](https://doi.org/10.1016/j.xgen.2022.100133)
+
+## Where I work
+
+I direct the Genomics and Molecular Epidemiology Laboratory at Pennington Biomedical. Its official page is on the [Pennington Biomedical site](https://www.pbrc.edu/research-and-faculty/faculty/hughes-david.aspx).

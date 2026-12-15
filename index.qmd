@@ -1,0 +1,37 @@
+---
+pagetitle: "David A. Hughes"
+description: "Genetic epidemiologist. Research, software and an open lab book."
+page-layout: full
+listing:
+  id: latest
+  contents: "lab-book/posts/**/index.qmd"
+  sort: "date desc"
+  type: table
+  fields: [date, title, categories]
+  max-items: 6
+  sort-ui: false
+  filter-ui: false
+  date-format: "D MMM YYYY"
+---
+
+::: {.home-intro}
+# David A. Hughes {.unnumbered .unlisted}
+
+I'm an evolutionary anthropologist and genetic epidemiologist. I use genetics, metabolomics and proteomics to work out how body composition affects health, and I write R packages that make that work easier to repeat.
+
+::: {.links}
+- [GitHub](https://github.com/hughesevoanth)
+- [Google Scholar](https://scholar.google.com/citations?user=FpKKUEUAAAAJ&hl=en)
+- [ORCID](https://orcid.org/0000-0002-9644-8998)
+<!-- Add Spotify here: - [Spotify](https://open.spotify.com/user/YOUR-ID) -->
+:::
+:::
+
+{{< include assets/_home-tree.html >}}
+
+## Latest from the lab book
+
+::: {#latest}
+:::
+
+[All lab book entries](lab-book/index.qmd)

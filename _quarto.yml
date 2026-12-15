@@ -1,0 +1,62 @@
+project:
+  type: website
+  output-dir: _site
+  # Stops the build if a lab book post does not declare simulated or public data.
+  pre-render: scripts/check-posts.lua
+  render:
+    - "*.qmd"
+    - "lab-book/index.qmd"
+    - "lab-book/posts/**/index.qmd"
+  resources:
+    - "assets/fonts/*"
+
+website:
+  title: "David A. Hughes"
+  description: "Genetic epidemiologist. Research, software and an open lab book."
+  site-url: https://hughesevoanth.github.io
+  repo-url: https://github.com/hughesevoanth/hughesevoanth.github.io
+  favicon: assets/img/favicon.svg
+  open-graph: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    collapse-below: lg
+    left:
+      - text: About
+        href: about.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Research
+        href: research.qmd
+      - text: Software
+        href: software.qmd
+      - text: Data
+        href: data.qmd
+      - text: Talks
+        href: talks.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Lab book
+        href: lab-book/index.qmd
+  page-footer:
+    left: "A personal site. Views are my own, not those of my employer."
+    right:
+      - text: GitHub
+        href: https://github.com/hughesevoanth
+      - text: Lab book feed
+        href: lab-book/index.xml
+
+format:
+  html:
+    theme:
+      light: [assets/light.scss, assets/site.scss]
+      dark: [assets/dark.scss, assets/site.scss]
+    toc: false
+    email-obfuscation: javascript
+    html-math-method: mathml
+
+# R runs on your computer only. Results are stored in _freeze/, which is
+# committed, so GitHub can build the site without R and without any data.
+execute:
+  freeze: auto

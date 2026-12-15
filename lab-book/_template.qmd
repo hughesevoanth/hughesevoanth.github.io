@@ -1,0 +1,55 @@
+---
+title: "{{TITLE}}"
+description: "One sentence saying what you asked."
+date: "{{DATE}}"
+categories: []
+# Required. Either simulated or public.
+data-source: simulated
+# Required when data-source is public: name the dataset and link to it.
+data-ref: ""
+---
+
+## Question
+
+What did you want to know, and why?
+
+::: {.short-answer}
+**Short answer.** One or two sentences. Use inline R for numbers so they always match the results.
+:::
+
+## Data
+
+Say how the data were simulated, or where the public data came from.
+
+```{r}
+#| label: setup
+library(ggplot2)
+source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "../../.."), "R", "theme.R"))
+set.seed(1)
+```
+
+## Analysis
+
+```{r}
+#| label: fig-main
+#| fig-cap: "Say what the figure shows."
+#| fig-alt: "Describe the figure for someone who cannot see it."
+d <- data.frame(x = rnorm(200))
+d$y <- 0.3 * d$x + rnorm(200)
+
+ggplot(d, aes(x, y)) +
+  geom_point(colour = lab_colours[["slate"]], alpha = 0.5) +
+  geom_smooth(method = "lm", colour = lab_colours[["plum"]]) +
+  theme_labbook()
+```
+
+## What I would check next
+
+- 
+
+## Session
+
+```{r}
+#| label: session
+sessionInfo()
+```

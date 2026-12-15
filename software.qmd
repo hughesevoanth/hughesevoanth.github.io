@@ -1,0 +1,44 @@
+---
+title: "Software"
+description: "R packages I write or maintain."
+---
+
+## omiprep
+
+Prepares metabolomics and proteomics data for analysis. It reads files from Metabolon, Nightingale Health, Olink and SomaLogic, filters samples and features, and writes a report of what it did. Built with colleagues at the University of Bristol.
+
+[Code and documentation](https://github.com/MRCIEU/omiprep). [Preprint](https://doi.org/10.1101/2025.11.11.687831), posted when the package was called metaboprep v2.
+
+```r
+pak::pak("MRCIEU/omiprep")
+```
+
+## glsmr
+
+Tests whether an exposure and outcome have a non-linear relationship, in both observational and Mendelian randomization analyses. It fits a linear model and a generalized additive model, then estimates effects within strata.
+
+[Code and documentation](https://github.com/hughesevoanth/glsmr)
+
+```r
+devtools::install_github("hughesevoanth/glsmr")
+```
+
+## iPVs
+
+Picks a small set of representative variables from data where many features are correlated, and estimates how many independent variables there are.
+
+[Code and documentation](https://github.com/hughesevoanth/iPVs)
+
+```r
+devtools::install_github("hughesevoanth/iPVs")
+```
+
+## moosefun
+
+Functions I come back to time and again, kept in one place for me and my colleagues.
+
+[Code](https://github.com/hughesevoanth/moosefun)
+
+## metaboprep (replaced by omiprep)
+
+The original metabolomics package, described in [Bioinformatics](https://doi.org/10.1093/bioinformatics/btac059). Please use omiprep for new work.

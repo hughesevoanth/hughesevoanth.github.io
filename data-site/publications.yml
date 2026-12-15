@@ -1,0 +1,349 @@
+# One entry per paper, newest first. The publications page is built from this file.
+# DOI only, without https://doi.org/. Mark your own name with ** **.
+# kind: Article or Preprint. role: First author, Last author, or leave it out.
+
+- title: "Comprehensive Assessment of the Health and Nutritional Status of Active-Duty United States Army Soldiers: The Military Health and Nutrition Examination Study Protocol"
+  year: "2026"
+  authors: "Berryman CE, Bukhari AS, Rood JC, **Hughes DA**, …, Lieberman HR"
+  journal: "Current Developments in Nutrition"
+  doi: "10.1016/j.cdnut.2026.109420"
+  kind: Article
+
+- title: "Increasing Obesity Severity Is Associated With Less Surgical Care in the United States"
+  year: "2026"
+  authors: "Kachmar M, Corpodean F, Garcia Navas HJ, …, **Hughes DA**, …, Albaugh VL"
+  journal: "Obesity"
+  doi: "10.1002/oby.70240"
+  kind: Article
+
+- title: "Leveraging Multiomic Signatures to Predict Body Composition"
+  year: "2026"
+  authors: "Lakshmi S Devarakonda S, **Hughes DA**, Rodriguez C, Goncalves MD, Heymsfield SB"
+  journal: "Advances in Nutrition"
+  doi: "10.1016/j.advnut.2026.100626"
+  kind: Article
+
+- title: "Estimating the causal effect of body mass index on gut microbiota variation"
+  year: "2025"
+  authors: "**Hughes DA**, Corbin LJ, Proost S, Wade KH, Raes J, Timpson NJ"
+  journal: "medRxiv"
+  doi: "10.1101/2025.08.18.25333926"
+  kind: Preprint
+  role: First author
+
+- title: "metaboprep v2: Broadening the application of the metaboprep beyond metabolomics"
+  year: "2025"
+  authors: "Sunderland N, **Hughes DA**, Lee MA, McKinlay A, Timpson NJ, Corbin LJ"
+  journal: "bioRxiv"
+  doi: "10.1101/2025.11.11.687831"
+  kind: Preprint
+
+- title: "Metabotype identification via fasting and postprandial metabolomics and its association with type 2 diabetes incidence"
+  year: "2025"
+  authors: "Deng K, **Hughes DA**, de Mutsert R, …, Li-Gao R"
+  journal: "Cardiovascular Diabetology"
+  doi: "10.1186/s12933-025-02821-6"
+  kind: Article
+
+- title: "Non-linear Mendelian randomization: evaluation of effect modification in the residual and doubly-ranked methods with simulated and empirical examples"
+  year: "2025"
+  authors: "Hamilton FW, **Hughes DA**, Lu T, Kutalik Z, Gkatzionis A, Tilling K, Hartwig FP, Davey Smith G"
+  journal: "European Journal of Epidemiology"
+  doi: "10.1007/s10654-025-01208-x"
+  kind: Article
+
+- title: "Leveraging shared variation among traits for the discovery of genetic variants in complex phenotypes such as obesity"
+  year: "2025"
+  authors: "Fernández-Verdejo R, **Hughes DA**, Ravussin E"
+  journal: "Obesity"
+  doi: "10.1002/oby.24313"
+  kind: Article
+
+- title: "Non-linear Mendelian randomization: detection of biases using negative controls with a focus on BMI, Vitamin D and LDL cholesterol"
+  year: "2024"
+  authors: "Hamilton FW, **Hughes DA**, Spiller W, Tilling K, Davey Smith G"
+  journal: "European Journal of Epidemiology"
+  doi: "10.1007/s10654-024-01113-9"
+  kind: Article
+
+- title: "The association between body mass index and metabolite response to a liquid mixed meal challenge: a Mendelian randomization study"
+  year: "2024"
+  authors: "**Hughes DA**, Li-Gao R, Bull CJ, de Mutsert R, Rosendaal FR, Mook-Kanamori DO, Willems van Dijk K, Timpson NJ"
+  journal: "The American Journal of Clinical Nutrition"
+  doi: "10.1016/j.ajcnut.2024.03.009"
+  kind: Article
+  role: First author
+
+- title: "A genome-wide association study of neutrophil count in individuals associated to an African continental ancestry group facilitates studies of malaria pathogenesis"
+  year: "2024"
+  authors: "Constantinescu AE, **Hughes DA**, Bull CJ, …, Vincent EE"
+  journal: "Human Genomics"
+  doi: "10.1186/s40246-024-00585-w"
+  kind: Article
+
+- title: "Genome-wide characterization of circulating metabolic biomarkers"
+  year: "2024"
+  authors: "Karjalainen MK, Karthikeyan S, Oliver-Williams C, …, **Hughes DA**, …, Kettunen J"
+  journal: "Nature"
+  doi: "10.1038/s41586-024-07148-y"
+  kind: Article
+
+- title: "Impact of weight loss on cancer-related proteins in serum: results from a cluster randomised controlled trial of individuals with type 2 diabetes"
+  year: "2024"
+  authors: "Bull CJ, Hazelwood E, Legge DN, …, **Hughes DA**, …, Vincent EE"
+  journal: "EBioMedicine"
+  doi: "10.1016/j.ebiom.2024.104977"
+  kind: Article
+
+- title: "The metabolomic signature of weight loss and remission in the Diabetes Remission Clinical Trial (DiRECT)"
+  year: "2024"
+  authors: "Corbin LJ, **Hughes DA**, Bull CJ, …, Timpson NJ"
+  journal: "Diabetologia"
+  doi: "10.1007/s00125-023-06019-x"
+  kind: Article
+
+- title: "Using trials of caloric restriction and bariatric surgery to explore the effects of body mass index on the circulating proteome"
+  year: "2023"
+  authors: "Goudswaard LJ, Smith ML, **Hughes DA**, …, Corbin LJ"
+  journal: "Scientific Reports"
+  doi: "10.1038/s41598-023-47030-x"
+  kind: Article
+
+- title: "Application of Mendelian randomization to explore the causal role of the human gut microbiome in colorectal cancer"
+  year: "2023"
+  authors: "Hatcher C, Richenberg G, Waterson S, …, **Hughes DA**, …, Wade KH"
+  journal: "Scientific Reports"
+  doi: "10.1038/s41598-023-31840-0"
+  kind: Article
+
+- title: "Loci for insulin processing and secretion provide insight into type 2 diabetes risk"
+  year: "2023"
+  authors: "Broadaway KA, Yin X, Williamson A, …, **Hughes DA**, …, Mohlke KL"
+  journal: "American Journal of Human Genetics"
+  doi: "10.1016/j.ajhg.2023.01.002"
+  kind: Article
+
+- title: "Inflammation proteomics datasets in the ALSPAC cohort"
+  year: "2022"
+  authors: "Goulding N, Goudswaard LJ, **Hughes DA**, …, Suderman M"
+  journal: "Wellcome Open Research"
+  doi: "10.12688/wellcomeopenres.18482.2"
+  kind: Article
+
+- title: "Population dynamics and genetic connectivity in recent chimpanzee history"
+  year: "2022"
+  authors: "Fontsere C, Kuhlwilm M, Morcillo-Suarez C, …, **Hughes DA**, …, Marques-Bonet T"
+  journal: "Cell Genomics"
+  doi: "10.1016/j.xgen.2022.100133"
+  kind: Article
+
+- title: "A multivariant recall-by-genotype study of the metabolomic signature of BMI"
+  year: "2022"
+  authors: "Fang S, Wade KH, **Hughes DA**, Fitzgibbon S, Yip V, Timpson NJ, Corbin LJ"
+  journal: "Obesity"
+  doi: "10.1002/oby.23441"
+  kind: Article
+
+- title: "metaboprep: an R package for preanalysis data description and processing"
+  year: "2022"
+  authors: "**Hughes DA**, Taylor K, McBride N, Lee MA, Mason D, Lawlor DA, Timpson NJ, Corbin LJ"
+  journal: "Bioinformatics"
+  doi: "10.1093/bioinformatics/btac059"
+  kind: Article
+  role: First author
+
+- title: "A framework for research into continental ancestry groups of the UK Biobank"
+  year: "2022"
+  authors: "Constantinescu AE, Mitchell RE, Zheng J, Bull CJ, Timpson NJ, Amulic B, Vincent EE, **Hughes DA**"
+  journal: "Human Genomics"
+  doi: "10.1186/s40246-022-00380-5"
+  kind: Article
+  role: Last author
+
+- title: "Collection of genetic data at scale for a nationally representative population: the UK Millennium Cohort Study"
+  year: "2021"
+  authors: "Fitzsimons E, Moulton V, **Hughes DA**, …, Ring S"
+  journal: "Longitudinal and Life Course Studies"
+  doi: "10.1332/175795921X16223668101602"
+  kind: Article
+
+- title: "GWAS of stool frequency provides insights into gastrointestinal motility and irritable bowel syndrome"
+  year: "2021"
+  authors: "Bonfiglio F, Liu X, Smillie C, …, **Hughes DA**, …, D'Amato M"
+  journal: "Cell Genomics"
+  doi: "10.1016/j.xgen.2021.100069"
+  kind: Article
+
+- title: "Genetic Studies of Metabolomics Change After a Liquid Meal Illuminate Novel Pathways for Glucose and Lipid Metabolism"
+  year: "2021"
+  authors: "Li-Gao R, **Hughes DA**, van Klinken JB, de Mutsert R, Rosendaal FR, Mook-Kanamori DO, Timpson NJ, Willems van Dijk K"
+  journal: "Diabetes"
+  doi: "10.2337/db21-0397"
+  kind: Article
+
+- title: "Effects of adiposity on the human plasma proteome: observational and Mendelian randomisation estimates"
+  year: "2021"
+  authors: "Goudswaard LJ, Bell JA, **Hughes DA**, …, Timpson NJ"
+  journal: "International Journal of Obesity"
+  doi: "10.1038/s41366-021-00896-1"
+  kind: Article
+
+- title: "Loss-of-function mutations in the melanocortin 4 receptor in a UK birth cohort"
+  year: "2021"
+  authors: "Wade KH, Lam BYH, Melvin A, …, **Hughes DA**, …, O'Rahilly S"
+  journal: "Nature Medicine"
+  doi: "10.1038/s41591-021-01349-y"
+  kind: Article
+
+- title: "Variation of microRNA expression in the human placenta driven by population identity and sex of the newborn"
+  year: "2021"
+  authors: "Guo S, Huang S, Jiang X, …, **Hughes DA**, …, Khaitovich P"
+  journal: "BMC Genomics"
+  doi: "10.1186/s12864-021-07542-0"
+  kind: Article
+
+- title: "Dietary intake of vitamin A, lung function and incident asthma in childhood"
+  year: "2021"
+  authors: "Talaei M, **Hughes DA**, Mahmoud O, Emmett PM, Granell R, Guerra S, Shaheen SO"
+  journal: "The European Respiratory Journal"
+  doi: "10.1183/13993003.04407-2020"
+  kind: Article
+
+- title: "Large-scale association analyses identify host factors influencing human gut microbiome composition"
+  year: "2021"
+  authors: "Kurilshikov A, Medina-Gomez C, Bacigalupe R, …, **Hughes DA**, …, Zhernakova A"
+  journal: "Nature Genetics"
+  doi: "10.1038/s41588-020-00763-1"
+  kind: Article
+
+- title: "Maximizing the acquisition of unique reads in noninvasive capture sequencing experiments"
+  year: "2021"
+  authors: "Fontsere C, Alvarez-Estape M, Lester J, …, **Hughes DA**, Lizano E"
+  journal: "Molecular Ecology Resources"
+  doi: "10.1111/1755-0998.13300"
+  kind: Article
+
+- title: "Expanding the Geographic Characterisation of Epstein-Barr Virus Variation through Gene-Based Approaches"
+  year: "2020"
+  authors: "Telford M, **Hughes DA**, Juan D, Stoneking M, Navarro A, Santpere G"
+  journal: "Microorganisms"
+  doi: "10.3390/microorganisms8111686"
+  kind: Article
+
+- title: "Genome-wide associations of human gut microbiome variation and implications for causal inference analyses"
+  year: "2020"
+  authors: "**Hughes DA**, Bacigalupe R, Wang J, …, Raes J"
+  journal: "Nature Microbiology"
+  doi: "10.1038/s41564-020-0743-8"
+  kind: Article
+  role: First author
+
+- title: "Metabolic characterisation of disturbances in the APOC3/triglyceride-rich lipoprotein pathway through sample-based recall by genotype"
+  year: "2020"
+  authors: "Corbin LJ, **Hughes DA**, Chetwynd AJ, …, Timpson NJ"
+  journal: "Metabolomics"
+  doi: "10.1007/s11306-020-01689-9"
+  kind: Article
+
+- title: "Common variation at 16p11.2 is associated with glycosuria in pregnancy: findings from a genome-wide association study in European women"
+  year: "2020"
+  authors: "Lee MA, McMahon G, Karhunen V, …, **Hughes DA**, …, Timpson NJ"
+  journal: "Human Molecular Genetics"
+  doi: "10.1093/hmg/ddaa054"
+  kind: Article
+
+- title: "Associations between Maternal Psychosocial Stress, DNA Methylation, and Newborn Birth Weight Identified by Investigating Methylation at Individual, Regional, and Genome Levels"
+  year: "2019"
+  authors: "Clukay CJ, **Hughes DA**, Kertes DA, Mulligan CJ"
+  journal: "Human Biology"
+  doi: "10.13110/humanbiology.91.2.04"
+  kind: Article
+
+- title: "Reply to: Retesting the influences of mutation accumulation and antagonistic pleiotropy on human senescence and disease"
+  year: "2019"
+  authors: "Rodríguez JA, Farré X, Muntané G, Marigorta UM, **Hughes DA**, Spataro N, Bosch E, Navarro A"
+  journal: "Nature Ecology & Evolution"
+  doi: "10.1038/s41559-019-0926-y"
+  kind: Article
+
+- title: "Assessment of reproducibility and biological variability of fasting and postprandial plasma metabolite concentrations using 1H NMR spectroscopy"
+  year: "2019"
+  authors: "Li-Gao R, **Hughes DA**, le Cessie S, …, Mook-Kanamori DO"
+  journal: "PloS One"
+  doi: "10.1371/journal.pone.0218549"
+  kind: Article
+
+- title: "A roadmap for high-throughput sequencing studies of wild animal populations using noninvasive samples and hybridization capture"
+  year: "2019"
+  authors: "White LC, Fontsere C, Lizano E, **Hughes DA**, …, Vigilant L"
+  journal: "Molecular Ecology Resources"
+  doi: "10.1111/1755-0998.12993"
+  kind: Article
+
+- title: "Coronary artery disease, genetic risk and the metabolome in young individuals"
+  year: "2018"
+  authors: "Battram T, Hoskins L, **Hughes DA**, Kettunen J, Ring SM, Smith GD, Timpson NJ"
+  journal: "Wellcome Open Research"
+  doi: "10.12688/wellcomeopenres.14788.2"
+  kind: Article
+
+- title: "Biological Processes Modulating Longevity across Primates: A Phylogenetic Genome-Phenome Analysis"
+  year: "2018"
+  authors: "Muntané G, Farré X, Rodríguez JA, Pegueroles C, **Hughes DA**, de Magalhães JP, Gabaldón T, Navarro A"
+  journal: "Molecular Biology and Evolution"
+  doi: "10.1093/molbev/msy105"
+  kind: Article
+
+- title: "Formalising recall by genotype as an efficient approach to detailed phenotyping and causal inference"
+  year: "2018"
+  authors: "Corbin LJ, Tan VY, **Hughes DA**, …, Timpson NJ"
+  journal: "Nature Communications"
+  doi: "10.1038/s41467-018-03109-y"
+  kind: Article
+
+- title: "BNDF methylation in mothers and newborns is associated with maternal exposure to war trauma"
+  year: "2017"
+  authors: "Kertes DA, Bhatt SS, Kamin HS, **Hughes DA**, Rodney NC, Mulligan CJ"
+  journal: "Clinical Epigenetics"
+  doi: "10.1186/s13148-017-0367-x"
+  kind: Article
+
+- title: "Evaluating intra- and inter-individual variation in the human placental transcriptome"
+  year: "2015"
+  authors: "**Hughes DA**, Kircher M, He Z, Guo S, Fairbrother GL, Moreno CS, Khaitovich P, Stoneking M"
+  journal: "Genome Biology"
+  doi: "10.1186/s13059-015-0627-z"
+  kind: Article
+  role: First author
+
+- title: "Molecular evolution of UCP1 and the evolutionary history of mammalian non-shivering thermogenesis"
+  year: "2009"
+  authors: "**Hughes DA**, Jastroch M, Stoneking M, Klingenspor M"
+  journal: "BMC Evolutionary Biology"
+  doi: "10.1186/1471-2148-9-4"
+  kind: Article
+  role: First author
+
+- title: "Increased constraints on MC4R during primate and human evolution"
+  year: "2009"
+  authors: "**Hughes DA**, Hinney A, Brumm H, Wermter AK, Biebermann H, Hebebrand J, Stoneking M"
+  journal: "Human Genetics"
+  doi: "10.1007/s00439-008-0591-8"
+  kind: Article
+  role: First author
+
+- title: "Natural selection and the molecular basis of electrophoretic variation at the coagulation F13B locus"
+  year: "2009"
+  authors: "Ryan AW, **Hughes DA**, Tang K, Kelleher DP, Ryan T, McManus R, Stoneking M"
+  journal: "European Journal of Human Genetics"
+  doi: "10.1038/ejhg.2008.137"
+  kind: Article
+
+- title: "Humans"
+  year: "2004"
+  authors: "**Hughes DA**, Cordaux R, Stoneking M"
+  journal: "Current Biology"
+  doi: "10.1016/j.cub.2004.05.005"
+  kind: Article
+  role: First author
+

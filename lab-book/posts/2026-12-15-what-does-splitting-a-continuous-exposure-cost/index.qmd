@@ -1,0 +1,128 @@
+---
+title: "What does splitting a continuous exposure cost?"
+description: "Simulated power for a continuous exposure, a median split, and top against bottom quartile."
+date: "2026-12-15"
+categories: [statistics, power, simulation]
+data-source: simulated
+---
+
+::: {.callout-note appearance="minimal"}
+This is a worked example that shows the format of a lab book entry.
+:::
+
+## Question
+
+Exposures such as BMI are often cut into groups before analysis. If the true relationship is a straight line, how much power does that throw away?
+
+```{r}
+#| label: simulate
+library(ggplot2)
+source(file.path(Sys.getenv("QUARTO_PROJECT_DIR", "../../.."), "R", "theme.R"))
+set.seed(20261215)
+
+n     <- 500
+n_sim <- 4000
+betas <- seq(0, 0.25, by = 0.025)   # SD change in outcome per SD of exposure
+
+# Squared t statistic and p-value from a regression of y on one predictor
+t_test <- function(x, y) {
+  r <- cor(x, y)
+  t <- r * sqrt((length(x) - 2) / (1 - r^2))
+  c(t2 = t^2, p = 2 * pt(-abs(t), df = length(x) - 2))
+}
+
+one_sim <- function(beta) {
+  x <- rnorm(n)
+  y <- beta * x + rnorm(n, sd = sqrt(1 - beta^2))
+  q <- quantile(x, c(0.25, 0.75))
+  tails <- x <= q[1] | x >= q[2]
+  rbind(
+    continuous = t_test(x, y),
+    median     = t_test(as.numeric(x > median(x)), y),
+    quartiles  = t_test(as.numeric(x[tails] >= q[2]), y[tails])
+  )
+}
+
+labels <- c(continuous = "Continuous", median = "Median split",
+            quartiles = "Top against bottom quartile")
+
+res <- do.call(rbind, lapply(betas, function(b) {
+  s <- replicate(n_sim, one_sim(b))
+  data.frame(beta = b, method = labels[rownames(s)],
+             power = rowMeans(s[, "p", ] < 0.05),
+             signal = rowMeans(s[, "t2", ]) - 1)
+}))
+res$method <- factor(res$method, levels = labels)
+```
+
+```{r}
+#| label: summarise
+#| include: false
+# Share of the information kept, from the simulated test statistics at beta = 0.15
+at <- res[abs(res$beta - 0.15) < 1e-9, ]
+kept <- setNames(at$signal / at$signal[at$method == "Continuous"], as.character(at$method))
+power_at <- setNames(at$power, as.character(at$method))
+null <- res[res$beta == 0, ]
+pct <- function(v) paste0(round(100 * v), "%")
+```
+
+::: {.short-answer}
+**Short answer.** Quite a lot. A median split keeps about `r pct(kept[["Median split"]])` of the information, so it is like losing a third of your participants. Comparing the top and bottom quartiles keeps about `r pct(kept[["Top against bottom quartile"]])`, even though it discards half the sample.
+:::
+
+## Data
+
+Simulated. Each run draws `r n` people with a normally distributed exposure and a linear effect on the outcome, both on the standard deviation scale. I ran `r format(n_sim, big.mark = ",")` runs at each of `r length(betas)` effect sizes and tested each at p < 0.05.
+
+## Power
+
+```{r}
+#| label: fig-power
+#| fig-cap: "Power to detect a linear effect in 500 people, by how the exposure is coded."
+#| fig-alt: "Line chart of power against true effect size. The continuous exposure has the highest power throughout, top against bottom quartile is second and the median split is lowest."
+ggplot(res, aes(beta, power, colour = method, linetype = method)) +
+  geom_hline(yintercept = 0.8, colour = lab_colours[["grey"]], linewidth = 0.3) +
+  geom_line(linewidth = 0.9) +
+  geom_point(size = 1.6) +
+  scale_colour_manual(values = unname(lab_colours[c("slate", "plum", "ochre")])) +
+  scale_linetype_manual(values = c("solid", "22", "62")) +
+  scale_y_continuous(labels = scales::percent, limits = c(0, 1)) +
+  labs(x = "True effect (SD of outcome per SD of exposure)", y = "Power",
+       colour = NULL, linetype = NULL) +
+  theme_labbook() +
+  theme(legend.position = "top", legend.justification = "left",
+        legend.key.width = unit(1.6, "cm"))
+```
+
+At a true effect of 0.15, power is `r pct(power_at[["Continuous"]])` with the continuous exposure, `r pct(power_at[["Top against bottom quartile"]])` for top against bottom quartile and `r pct(power_at[["Median split"]])` for the median split. With no true effect, all three give a false positive in about `r pct(mean(null$power))` of runs, as they should.
+
+## Check against theory
+
+For a normal exposure and a small linear effect, a median split should keep 2/π of the information and the outer quartiles about 81%.
+
+```{r}
+#| label: tbl-kept
+#| tbl-cap: "Information kept, relative to the continuous exposure."
+z <- qnorm(0.75)
+knitr::kable(
+  data.frame(
+    Coding    = unname(labels),
+    Simulated = round(kept[unname(labels)], 2),
+    Theory    = round(c(1, 2 / pi, 8 * dnorm(z)^2), 2)
+  ),
+  row.names = FALSE
+)
+```
+
+## What I would check next
+
+- Skewed exposures, where the tails carry more of the information.
+- Relationships that are not straight lines. Grouping is often defended as a way to see these, so a spline is the fair comparison.
+
+## Session
+
+```{r}
+#| label: session
+#| code-fold: false
+cat(R.version.string, "\nggplot2", format(packageVersion("ggplot2")))
+```

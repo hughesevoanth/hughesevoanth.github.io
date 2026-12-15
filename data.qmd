@@ -1,0 +1,26 @@
+---
+title: "Data"
+description: "Datasets I helped create or describe, and where to find out more."
+---
+
+I can't share individual-level data from these studies. Access is managed by each study, and the papers below explain what exists.
+
+## Inflammation proteomics in ALSPAC
+
+Ninety-two inflammatory proteins measured with Olink in mothers and their children from the Avon Longitudinal Study of Parents and Children. The filtered dataset holds 8,983 samples.
+
+[Data note](https://doi.org/10.12688/wellcomeopenres.18482.2)
+
+## Genetic data in the UK Millennium Cohort Study
+
+A DNA bank of 23,336 saliva samples from children and their parents. The paper covers collection, extraction, genotyping and imputation.
+
+[Paper](https://doi.org/10.1332/175795921X16223668101602)
+
+## Ancestry groups in UK Biobank
+
+A framework for assigning participants to continental ancestry groups and describing the population structure within each group.
+
+[Paper](https://doi.org/10.1186/s40246-022-00380-5)
+
+<!-- TODO (David): add links to any summary statistics you have deposited, such as the gut microbiome GWAS. -->

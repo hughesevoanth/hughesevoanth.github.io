@@ -1,0 +1,13 @@
+```{=html}
+<div class="list">
+<% for (const item of items) { %>
+<div class="pub" <%= metadataAttrs(item) %>>
+<div class="pub-year listing-year"><%- item.year %></div>
+<div>
+<div class="pub-title listing-title"><a href="https://doi.org/<%- item.doi %>"><%- item.title %></a></div>
+<div class="pub-detail"><span class="listing-authors"><%= item.authors.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>") %></span><br><span class="listing-journal"><em><%- item.journal %></em></span><% if (item.kind === "Preprint") { %> <span class="pub-note">Preprint, not peer reviewed</span><% } %></div>
+</div>
+</div>
+<% } %>
+</div>
+```

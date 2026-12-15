@@ -1,0 +1,7 @@
+---
+title: "Teaching"
+---
+
+I teach workshops on R, genome-wide association studies and Mendelian randomization.
+
+<!-- TODO (David): add courses, dates and links to materials. -->

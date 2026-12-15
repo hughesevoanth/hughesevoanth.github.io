@@ -1,0 +1,56 @@
+# Built site and caches
+/.quarto/
+/_site/
+*_cache/
+**/*.quarto_ipynb
+/lab-book/**/index.html
+/lab-book/**/index_files/
+
+# Drafts never go to GitHub: a public repository shows every file in it.
+/lab-book/drafts/*
+!/lab-book/drafts/_metadata.yml
+/_freeze/lab-book/drafts/
+
+# Data files never go to GitHub by default.
+# Small public files may go in a folder called data-public/.
+*.rds
+*.RDS
+*.rda
+*.RData
+*.csv
+*.csv.gz
+*.tsv
+*.txt.gz
+*.xls
+*.xlsx
+*.sas7bdat
+*.xpt
+*.dta
+*.sav
+*.parquet
+*.feather
+*.bed
+*.bim
+*.fam
+*.bgen
+*.vcf
+*.vcf.gz
+*.db
+*.sqlite
+data/
+data-raw/
+data-private/
+!**/data-public/
+!**/data-public/**
+
+# R and system files
+.Rhistory
+.Rproj.user/
+.Renviron
+.DS_Store
+.env
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Claude session notes
+.remember/

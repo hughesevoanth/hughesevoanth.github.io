@@ -1,0 +1,14 @@
+# Settings shared by every lab book post.
+author: "David A. Hughes"
+toc: true
+toc-title: "On this page"
+code-fold: true
+code-summary: "Show the code"
+code-copy: true
+fig-width: 7
+fig-height: 4.3
+fig-dpi: 200
+page-layout: article
+execute:
+  warning: false
+  message: false

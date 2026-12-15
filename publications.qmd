@@ -1,0 +1,17 @@
+---
+title: "Publications"
+description: "Newest first. Filter by title, author, journal or year."
+listing:
+  id: pubs
+  contents: data-site/publications.yml
+  template: assets/pubs.ejs
+  sort: false
+  sort-ui: false
+  filter-ui: [title, authors, journal, year]
+  page-size: 200
+---
+
+Also on [Google Scholar](https://scholar.google.com/citations?user=FpKKUEUAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0002-9644-8998).
+
+::: {#pubs}
+:::

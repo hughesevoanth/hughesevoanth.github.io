@@ -1,0 +1,13 @@
+---
+title: "Talks"
+---
+
+Slides and recordings will be listed here.
+
+<!-- TODO (David): add talks, newest first, in this form:
+
+## Title of the talk
+
+Event, place, month and year. [Slides](link). [Recording](link).
+
+-->
