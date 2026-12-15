@@ -13,6 +13,16 @@ Prepares metabolomics and proteomics data for analysis. It reads files from Meta
 pak::pak("MRCIEU/omiprep")
 ```
 
+## synthetica
+
+Makes synthetic copies of tabular data. Each variable keeps its distribution and missingness, the correlations between variables are kept, and no real row is copied. It handles numeric, whole-number, binary and categorical columns, and can add batch effects, group effects and repeated measures. I wrote it to share realistic copies of cohort 'omics data from Metabolon, Olink, Nightingale Health and SomaLogic, but it works on any data frame.
+
+[Documentation](https://hughesevoanth.github.io/synthetica/). [Code](https://github.com/hughesevoanth/synthetica).
+
+```r
+remotes::install_github("hughesevoanth/synthetica")
+```
+
 ## glsmr
 
 Tests whether an exposure and outcome have a non-linear relationship, in both observational and Mendelian randomization analyses. It fits a linear model and a generalized additive model, then estimates effects within strata.

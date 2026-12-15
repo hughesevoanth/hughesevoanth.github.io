@@ -4,4 +4,16 @@ title: "Teaching"
 
 I teach workshops on R, genome-wide association studies and Mendelian randomization.
 
-<!-- TODO (David): add courses, dates and links to materials. -->
+## Introduction to R
+
+A four-day short course at Pennington Biomedical for students and researchers with little or no experience of R. It starts with the basics, then covers writing scripts, fixing errors, R Markdown, the tidyverse, ggplot2 and data wrangling. On the last afternoon people work on their own data. It builds on the University of Bristol course [Introduction to programming using R](https://github.com/MRCIEU/introduction-to-r).
+
+[Slides, practicals and solutions](https://github.com/hughesevoanth/intro_to_r)
+
+## Mendelian randomization in Uganda
+
+In 2023 I was one of the tutors from the MRC Integrative Epidemiology Unit at the University of Bristol who taught a short course on GWAS and Mendelian randomization in Entebbe, Uganda. Thirty participants took part, mostly from the MRC/UVRI and LSHTM Uganda Research Unit and Makerere University. The practicals used the Ugandan Genome Resource, and the course ended with an MR hackathon.
+
+[Blog post about the course](https://ieureka.blogs.bristol.ac.uk/2023/12/19/supporting-mendelian-randomization-in-uganda/)
+
+<!-- TODO (David): add other courses, dates and links to materials. -->
