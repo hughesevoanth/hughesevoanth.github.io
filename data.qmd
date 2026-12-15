@@ -23,4 +23,10 @@ A framework for assigning participants to continental ancestry groups and descri
 
 [Paper](https://doi.org/10.1186/s40246-022-00380-5)
 
-<!-- TODO (David): add links to any summary statistics you have deposited, such as the gut microbiome GWAS. -->
+## Gut microbiome GWAS summary statistics
+
+Summary statistics from 152 genome-wide association analyses of gut microbial traits, from the Flemish Gut Flora Project (FGFP), FoCus and PopGen. They support our 2020 paper in Nature Microbiology. Anyone can download them under a CC BY 4.0 licence. The full download is about 110 GB.
+
+[Data](https://data.bris.ac.uk/data/dataset/22bqn399f9i432q56gt3wfhzlc) · [Paper](https://doi.org/10.1038/s41564-020-0743-8)
+
+<!-- TODO (David): add links to any other summary statistics you have deposited. -->
